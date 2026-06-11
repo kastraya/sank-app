@@ -1,21 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#15161b"/>
-      <stop offset="1" stop-color="#1c1e25"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.78" cy="0.2" r="0.5">
-      <stop offset="0" stop-color="#f0a92b" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#f0a92b" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
-  <g fill="none" stroke="#f0a92b" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
-    <!-- martini glass -->
-    <path d="M150 168 L362 168 L256 296 Z"/>
-    <line x1="256" y1="296" x2="256" y2="372"/>
-    <line x1="196" y1="372" x2="316" y2="372"/>
+  <rect width="512" height="512" rx="112" fill="#0e0f13"/>
+  <g fill="none" stroke="#e9a23b" stroke-width="34" stroke-linecap="round">
+    <!-- tally mark: 4 strokes + diagonal strike -->
+    <path d="M122 116v280"/>
+    <path d="M211 116v280"/>
+    <path d="M300 116v280"/>
+    <path d="M389 116v280"/>
+    <path d="M84 372L428 140"/>
   </g>
-  <circle cx="318" cy="196" r="15" fill="#f0a92b"/>
 </svg>
